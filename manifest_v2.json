@@ -1,0 +1,63 @@
+{
+  "item": {
+    "id": "com.captiveinacage.infinitysword",
+    "restype": "quick_app",
+    "name": "笼中囚徒",
+    "description": "《笼中囚徒》是一款专为小米手环打造的回合制密室逃脱策略游戏，抬腕即可在 26×26 的未知网格密室中与杀手展开追逐与博弈。\n\n🔴【购买必读】请先在 AstroBox 绑定与购买相同的爱发电账号，付款后回 AstroBox 直接安装！\n🔴【购买必读】请先在 AstroBox 绑定与购买相同的爱发电账号，付款后回 AstroBox 直接安装！\n🔴【购买必读】请先在 AstroBox 绑定与购买相同的爱发电账号，付款后回 AstroBox 直接安装！\n\n【核心玩法】\n• 单人模式（逃亡者 vs AI 杀手）：独自探索随机生成的密室，收集钥匙与道具，躲避追击并寻找出口逃生。\n• 双人同屏模式（逃亡者 vs 杀手）：双方轮流操作，分别拥有专属技能与视野机制，斗智斗勇、策略拉满。\n• 丰富房间与道具系统：包含普通房、信息房、奖励房、陷阱房、传送房、伪装房、钥匙房与锁定出口，支持合成与技能搭配。\n• 专为手环优化：内置实时 3×3 缩略地图、探索/追杀日志（支持置顶与快捷管理）、多槽位存档读档，以及防误触手势设计。\n\n【适配机型】\n小米手环 9 / 9 Pro / 10 / 10 Pro / 11\n\n【交流与反馈】\n游戏交流群：701592567\n问题反馈：1583400854@qq.com 或直接在爱发电私信\n\n【说明】\n本渠道为 AstroBox 爱发电专属版本，与表盘自定义等其他渠道订单独立，互不通用。",
+    "preview": [
+      "media/preview-01-modes.jpg",
+      "media/preview-02-rooms.jpg",
+      "media/preview-03-band-ui.jpg",
+      "media/preview-04-notice.jpg"
+    ],
+    "icon": "media/icon_512x512.webp",
+    "cover": "media/lzqt-cover.jpg",
+    "author": [
+      {
+        "name": "skdkzzx",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "1.5.3",
+      "file_name": "downloads/lzqt10.rpk",
+      "versionCode": 2
+    },
+    "xmb10nfc": {
+      "version": "1.5.3",
+      "file_name": "downloads/lzqt10.rpk",
+      "versionCode": 2
+    },
+    "xmb10p": {
+      "version": "1.5.3",
+      "file_name": "downloads/lzqt10p.rpk",
+      "versionCode": 2
+    },
+    "xmb11": {
+      "version": "1.5.3",
+      "file_name": "downloads/lzqt10.rpk",
+      "versionCode": 2
+    },
+    "xmb11nfc": {
+      "version": "1.5.3",
+      "file_name": "downloads/lzqt10.rpk",
+      "versionCode": 2
+    },
+    "xmb9": {
+      "version": "1.5.3",
+      "file_name": "downloads/lzqt9.rpk",
+      "versionCode": 2
+    },
+    "xmb9p": {
+      "version": "1.5.3",
+      "file_name": "downloads/lzqt10p.rpk",
+      "versionCode": 2
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
